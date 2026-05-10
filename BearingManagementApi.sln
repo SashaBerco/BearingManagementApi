@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BearingManagementApi", "BearingManagementApi\BearingManagementApi.csproj", "{4FB045C8-720D-4C48-920E-1ECB7E2274DA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BearingManagement.Tests", "BearingManagement.Tests\BearingManagement.Tests.csproj", "{3A8A5ED9-44A9-4A1D-9D95-E69DEEE0C8CB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4FB045C8-720D-4C48-920E-1ECB7E2274DA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4FB045C8-720D-4C48-920E-1ECB7E2274DA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4FB045C8-720D-4C48-920E-1ECB7E2274DA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4FB045C8-720D-4C48-920E-1ECB7E2274DA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3A8A5ED9-44A9-4A1D-9D95-E69DEEE0C8CB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3A8A5ED9-44A9-4A1D-9D95-E69DEEE0C8CB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3A8A5ED9-44A9-4A1D-9D95-E69DEEE0C8CB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3A8A5ED9-44A9-4A1D-9D95-E69DEEE0C8CB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
